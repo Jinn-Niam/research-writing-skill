@@ -64,15 +64,15 @@ Assert-Contains "skills/using-research-writing/SKILL.md" "paper-orchestration.*w
 Assert-Contains "skills/using-research-writing/SKILL.md" "paper-orchestration.*shape=box" "DOT flow includes orchestration"
 
 Assert-Contains "skills/writing-chapters/SKILL.md" "evidence-driven-writing" "evidence-driven chapter routing"
-Assert-Contains "skills/writing-chapters/SKILL.md" "输入.*输出|input-to-output" "methodology input-to-output flow"
-Assert-Contains "skills/writing-chapters/SKILL.md" "正文污染|contamination firewall" "body contamination firewall"
+Assert-Contains "skills/writing-chapters/SKILL.md" "input-to-output" "methodology input-to-output flow"
+Assert-Contains "skills/writing-chapters/SKILL.md" "contamination firewall" "body contamination firewall"
 Assert-Contains "skills/writing-chapters/SKILL.md" "contamination firewall|user requirements" "user-request exclusion rule"
 
-Assert-Contains "skills/literature-review/SKILL.md" "证据.*论点|evidence.*claim" "evidence-claim mapping"
-Assert-Contains "skills/literature-review/SKILL.md" "citation slot|引用位置" "citation placement planning"
+Assert-Contains "skills/literature-review/SKILL.md" "evidence.*claim" "evidence-claim mapping"
+Assert-Contains "skills/literature-review/SKILL.md" "citation slot" "citation placement planning"
 
-Assert-Contains "skills/figures-python/SKILL.md" "data manifest|数据清单" "figure data manifest"
-Assert-Contains "skills/figures-python/SKILL.md" "mock|模拟|synthetic" "mock data boundary"
+Assert-Contains "skills/figures-python/SKILL.md" "data manifest" "figure data manifest"
+Assert-Contains "skills/figures-python/SKILL.md" "mock|synthetic" "mock data boundary"
 
 Assert-Contains "skills/verification/SKILL.md" "check_skill_integrity\.ps1" "skill integrity verification"
 Assert-Contains "skills/verification/SKILL.md" "research_quality_gate\.ps1" "manuscript quality gate verification"
@@ -82,9 +82,9 @@ Assert-Contains "SKILL.md" "evidence-driven-writing" "main skill list includes e
 Assert-Contains "SKILL.md" "experiment-results-planning" "main skill list includes experiment planning"
 Assert-Contains "AGENTS.md" "paper-orchestration" "agent guide mentions orchestration"
 Assert-Contains "CLAUDE.md" "paper-orchestration" "Claude guide mentions orchestration"
-Assert-Contains "README.md" "paper-orchestration" "Chinese README mentions orchestration"
+Assert-Contains "README.md" "paper-orchestration" "README mentions orchestration"
 Assert-Contains "README_EN.md" "paper-orchestration" "English README mentions orchestration"
-Assert-Contains "README.md" "research_quality_gate\.ps1" "Chinese README mentions quality gate"
+Assert-Contains "README.md" "research_quality_gate\.ps1" "README mentions quality gate"
 Assert-Contains "README_EN.md" "research_quality_gate\.ps1" "English README mentions quality gate"
 Assert-Contains "AGENTS.md" "research_quality_gate\.ps1" "agent guide mentions quality gate"
 Assert-Contains "CLAUDE.md" "research_quality_gate\.ps1" "Claude guide mentions quality gate"

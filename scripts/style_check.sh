@@ -19,19 +19,19 @@ echo "Checking: $FILE"
 printf "\n[1] Unnecessary bold markers (** or __):\n"
 rg -n '\*\*|__' "$FILE" || echo "OK"
 
-printf "\n[2] List lines (正文需谨慎使用):\n"
+printf "\n[2] List lines (use carefully in manuscript body):\n"
 rg -n '^\s*([-*+]\s+|[0-9]+\.\s+)' "$FILE" || echo "OK"
 
 printf "\n[3] Banned transition/emphasis phrases:\n"
-rg -n '首先|其次|最后|此外|另外|接下来|值得注意的是|需要指出的是|重要的是|必须强调的是' "$FILE" || echo "OK"
+rg -ni 'firstly|secondly|lastly|in conclusion|in summary|moreover|furthermore|last but not least|it is worth noting that|it should be emphasized that|importantly|undoubtedly proves' "$FILE" || echo "OK"
 
-printf "\n[4] Banned English transition/emphasis phrases:\n"
-rg -ni 'first and foremost|to begin with|moreover|furthermore|last but not least|it is worth noting that|importantly' "$FILE" || echo "OK"
+printf "\n[4] NIW overclaim phrases requiring manual review:\n"
+rg -ni 'guarantees approval|meets all niw requirements|undoubtedly satisfies|proves national interest|will certainly|without question' "$FILE" || echo "OK"
 
-printf "\n[5] Subjective first-person phrases (论文正文慎用):\n"
-rg -ni '我认为|我觉得|我个人(认为|看法)|我的研究|in my opinion|i believe' "$FILE" || echo "OK"
+printf "\n[5] Subjective first-person phrases to use carefully in manuscript body:\n"
+rg -ni 'in my opinion|i believe|i think|my research proves|i personally' "$FILE" || echo "OK"
 
-printf "\n[6] Consecutive non-empty lines (可能缺少段间空行，人工复核):\n"
+printf "\n[6] Consecutive non-empty lines (possible missing paragraph spacing; manual review):\n"
 awk '
   {
     if (NR>1) {

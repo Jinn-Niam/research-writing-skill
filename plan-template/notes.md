@@ -1,52 +1,21 @@
-# 重要笔记
+# Notes
 
-> 用途：记录用户偏好、关键决策和上下文恢复信息。
+Use this file for project memory that should not enter the final manuscript or NIW petition body.
 
-## 一、用户偏好
+## User Requirements
 
-### 写作风格偏好
-- 
+- Document type:
+- Target audience:
+- Attorney or template constraints:
+- Tone preferences:
 
-### 排版偏好
-- 正文默认不加粗
-- 段落之间空一行
-- 正文优先连续段落，不使用列表
-- 
+## Evidence Notes
 
-### 输出偏好
-- 
+- Verified facts:
+- Evidence gaps:
+- Claims requiring source checks:
+- Items that must remain as planning placeholders:
 
-## 二、关键决策
+## Process Notes
 
-### [日期] [决策主题]
-
-- 背景：
-- 决策：
-- 原因：
-- 影响范围：
-
-## 三、约束与风险
-
-- 硬性约束（格式、字数、截止时间）：
-- 当前风险（时间、数据、文献、方法）：
-- 风险应对：
-
-## 四、文献与数据笔记
-
-### 文献
-- 标题：
-- 作者/年份：
-- 核心观点：
-- 与本研究关系：
-
-### 数据
-- 数据来源：
-- 数据质量问题：
-- 清洗说明：
-
-## 五、上下文恢复卡（必须维护）
-
-- 项目一句话概述：
-- 当前正在做什么：
-- 下一步立即行动：
-- 当前不可违反的规则：
+Keep brainstorming notes, reminders, and drafting instructions here rather than in `chapters/`.
