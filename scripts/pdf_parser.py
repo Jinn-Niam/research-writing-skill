@@ -35,39 +35,28 @@ except ImportError:
 SECTION_PATTERNS = {
     "abstract": [
         r"^abstract\s*$",
-        r"^摘要\s*$",
         r"^abstract[.:]",
     ],
     "introduction": [
         r"^1\.?\s*introduction\s*$",
         r"^introduction\s*$",
-        r"^一、引言\s*$",
-        r"^1\s+引言\s*$",
     ],
     "methods": [
         r"^2\.?\s*methods?\s*$",
         r"^methodology\s*$",
         r"^materials\s+and\s+methods\s*$",
-        r"^二、方法\s*$",
-        r"^2\s+方法\s*$",
     ],
     "results": [
         r"^3\.?\s*results?\s*$",
         r"^findings\s*$",
-        r"^三、结果\s*$",
-        r"^3\s+结果\s*$",
     ],
     "discussion": [
         r"^4\.?\s*discussion\s*$",
         r"^conclusions?\s*$",
-        r"^四、讨论\s*$",
-        r"^4\s+讨论\s*$",
-        r"^五、结论\s*$",
     ],
     "references": [
         r"^references?\s*$",
         r"^bibliography\s*$",
-        r"^参考文献\s*$",
     ],
 }
 

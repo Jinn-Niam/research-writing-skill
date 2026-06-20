@@ -1,11 +1,11 @@
 ---
 name: evidence-driven-writing
-description: Use when writing or revising Introduction, Related Work, background, literature synthesis, or any section where references must drive claims
+description: Use when writing or revising NIW merit sections, Introduction, Related Work, background, literature synthesis, or any section where references must drive claims
 ---
 
 # Evidence-Driven Writing
 
-This skill turns a literature pool into manuscript argument. It is required for Introduction, Related Work, and any background section with citations.
+This skill turns a literature and exhibit pool into a traceable argument. It is required for NIW national-interest rationale, proposed-endeavor support, Introduction, Related Work, Background, and any cited section.
 
 ## Hard Gate
 
@@ -19,17 +19,18 @@ Required artifacts:
 
 ## Evidence Map
 
-Create one row per usable source:
+Create one row per usable source or exhibit:
 
-| Source ID | Citation | Source type | Abstract-level finding | Usable fact | Supported claim | Citation slot | Risk |
+| Source ID | Citation or exhibit | Source type | Verified fact | Supported claim | Citation slot | NIW relevance | Risk |
 |---|---|---|---|---|---|---|---|
 
 Rules:
 
-- Use the user's literature pool first.
-- Use only information present in title, abstract, DOI metadata, or user-provided notes unless full text is available.
-- One citation must support one concrete claim, not a vague field statement.
-- Mark weak or indirect support as `Risk: indirect`.
+- Use the user's evidence first.
+- Use only information from title, abstract, DOI metadata, public records, user-provided notes, or available full text.
+- One citation or exhibit supports one concrete claim.
+- Mark weak, indirect, dated, or self-authored evidence as risk.
+- Separate established impact from proposed future benefit.
 
 ## Paragraph Blueprint
 
@@ -37,37 +38,44 @@ For each paragraph, define:
 
 ```markdown
 ### Paragraph N
-- Role: context / method landscape / limitation / gap / contribution
+- Role: context / field importance / evidence synthesis / limitation / proposed endeavor / contribution / future plan
 - Main claim:
 - Evidence IDs:
+- Citation slot:
 - Contrast or transition:
 - Forbidden content:
 ```
 
 Only after the blueprint is complete may manuscript prose be written.
 
-## Introduction Pattern
+## NIW Argument Pattern
+
+A strong NIW-facing evidence section usually follows this chain:
+
+1. Define the field problem and why it matters.
+2. Explain the specific proposed endeavor or research contribution.
+3. Connect the contribution to evidence: publications, citations, implementation, patents, standards, awards, grants, clinical use, industry adoption, or independent expert views.
+4. State the public or field-level benefit without overstating legal conclusions.
+5. Separate demonstrated achievements from future plans.
+
+## Research Introduction Pattern
 
 A publishable technical Introduction usually follows this chain:
 
-1. Application context and why the problem matters, supported by foundational or survey citations.
-2. Existing technical routes, grouped by method family rather than by paper list.
-3. Bottleneck cascade: what each route solves and what remains unsolved.
-4. Specific research gap that the proposed method can realistically address.
-5. Contributions written as prose or a short list only if the target style allows it.
-
-For computer science / engineering SCI drafts, integrate the most relevant related-work synthesis into the Introduction unless the locked outline explicitly requires a standalone Related Work chapter. The section must read as an argument: field pressure, existing routes, unresolved bottleneck, proposed position, and contribution boundary.
-
-Do not end the Introduction with a long mechanical chapter map. One concise manuscript-organization paragraph is enough.
+1. Application context and why the problem matters.
+2. Existing technical routes grouped by method family.
+3. Bottleneck cascade: what each route solves and what remains unresolved.
+4. Specific research gap the proposed method can address.
+5. Contributions written as prose or a short target-compliant list.
 
 ## Related Work Pattern
 
 Organize by theme, not by chronological paper dump:
 
-- Theme opening: define the method family or research stream.
-- Evidence synthesis: compare 2-4 sources in the same paragraph.
-- Critical boundary: state what the theme does not solve.
-- Bridge: explain why the next theme or the proposed method is needed.
+- Theme opening.
+- Evidence synthesis across 2-4 sources.
+- Critical boundary.
+- Bridge to the proposed method or endeavor.
 
 ## Body Contamination Firewall
 
@@ -77,16 +85,8 @@ Compression is not deletion. When shortening, preserve the claim, evidence, meth
 
 ## Anti-Enumeration Gate
 
-Literature-driven sections fail review if they read like a sequence of source notes. Each paragraph must synthesize at least two of the following:
-
-- a problem condition;
-- a method family;
-- a limitation shared by multiple studies;
-- a direct bridge to the proposed method;
-- a citation-backed boundary.
-
-If a paragraph can be converted into a table row without losing meaning, it is not yet manuscript prose.
+Literature-driven and NIW evidence sections fail review if they read like source notes. Each paragraph must synthesize at least two of these elements: problem condition, method family, public benefit, limitation, citation-backed boundary, evidence of impact, or direct bridge to the proposed endeavor.
 
 ## GPR Sample
 
-For a reusable example of literature-driven argument structure extracted from the user's GPR passage, read `references/gpr-introduction-example.md`. Use it as a pattern, not as content for unrelated papers.
+For a reusable example of literature-driven argument structure, read `references/gpr-introduction-example.md`. Use it as a pattern, not as content for unrelated papers.
